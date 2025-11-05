@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" layoutX="1.0" maxHeight="-Infinity" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="442.0" prefWidth="651.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.evilcorp.laboratoryworkthree.Controller">
+   <children>
+      <ToolBar prefHeight="40.0" prefWidth="200.0">
+         <items>
+            <Label prefHeight="18.0" prefWidth="88.0" text="Game Difficulty:" />
+            <ComboBox fx:id="difficultySelector" minWidth="-Infinity" prefHeight="26.0" prefWidth="103.0" />
+            <Region prefHeight="30.0" prefWidth="4.0" />
+            <Label prefHeight="18.0" prefWidth="27.0" text="Size:" />
+            <ComboBox fx:id="comboBoxSize" onAction="#comboBoxSizeChanged" prefHeight="20.0" prefWidth="62.0" />
+            <Region prefHeight="30.0" prefWidth="4.0" />
+            <Label prefHeight="18.0" prefWidth="77.0" text="Choose Color:">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+            </Label>
+            <ComboBox fx:id="comboBoxColor" prefHeight="26.0" prefWidth="78.0" />
+            <Region prefHeight="31.0" prefWidth="6.0" />
+            <Button mnemonicParsing="false" onAction="#showGuideGame" text="Guide" />
+            <Region prefHeight="31.0" prefWidth="6.0" />
+            <Button fx:id="newGame" alignment="CENTER" mnemonicParsing="false" onAction="#ButtonNewGame" prefHeight="26.0" prefWidth="85.0" text="New Game" />
+         </items>
+      </ToolBar>
+      <Pane fx:id="pane" onMouseClicked="#MouseClickedInShape" prefHeight="400.0" prefWidth="669.0" />
+   </children>
+</VBox>
