@@ -31,6 +31,6 @@
             <Button fx:id="newGame" alignment="CENTER" mnemonicParsing="false" onAction="#ButtonNewGame" prefHeight="26.0" prefWidth="85.0" text="New Game" />
          </items>
       </ToolBar>
-      <Pane fx:id="pane" onMouseClicked="#MouseClickedInShape" prefHeight="400.0" prefWidth="669.0" />
+      <Pane fx:id="pane" onMouseClicked="#MouseClickedInShape" prefHeight="402.0" prefWidth="651.0" />
    </children>
 </VBox>

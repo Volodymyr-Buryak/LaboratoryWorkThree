@@ -1,10 +1,9 @@
 package com.evilcorp.laboratoryworkthree;
 
 import java.util.Map;
-import java.util.Objects;
-
 import javafx.fxml.FXML;
 import javafx.scene.Node;
+import java.util.Objects;
 import javafx.concurrent.Task;
 import javafx.scene.shape.Shape;
 import javafx.scene.paint.Color;

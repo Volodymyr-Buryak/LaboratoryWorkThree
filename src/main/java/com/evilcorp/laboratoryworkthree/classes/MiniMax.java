@@ -41,14 +41,14 @@ public final class MiniMax {
     @param boardSize - розмір ігрового поля
     @return оцінка поточного стану ігрового поля
      */
-    private static int minimax(Map<Coordinate, Color> cellColors, int depth, int alpha, int beta, boolean isMaximizing, Color currentPlayer, Level level, BoardSize boardSize) {
+    private static int minimax(Map<Coordinate, Color> cellColors, int depth, int alpha, int beta,
+                               boolean isMaximizing, Color currentPlayer, Level level, BoardSize boardSize) {
 
         if (depth == 0 || GameBoardPane.isGameOver(cellColors)) {
             return GameBoardPane.evaluateFunction(cellColors, GameBoardPane.getColorOpposite(currentPlayer), level, boardSize);
         }
 
         Color opponent = GameBoardPane.getColorOpposite(currentPlayer);
-
         if (isMaximizing) {
             int maxEval = Integer.MIN_VALUE;
             for (Coordinate move : GameBoardPane.getPossibleMoves(cellColors, currentPlayer)) {
@@ -75,5 +75,4 @@ public final class MiniMax {
             return minEval;
         }
     }
-
 }

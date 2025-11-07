@@ -190,17 +190,13 @@ public class GameBoardPane extends Pane {
             return 1000;
         }
 
-        if (level == Level.EASY && boardSize == BoardSize.SMALL) {
-            System.out.println("Easy level, small board evaluation");
+        if (level == Level.EASY && (boardSize == BoardSize.SMALL || BoardSize.MEDIUM == boardSize)) {
             return myMoves.size() * 5 + (int)(Math.random() * 10 - 5);
         }
 
-        if ((level == Level.EASY || level == Level.MEDIUM) && (BoardSize.MEDIUM == boardSize || boardSize == BoardSize.SMALL)) {
-            System.out.println("Easy or Medium level, small or medium board evaluation");
+        if (level == Level.MEDIUM && (BoardSize.MEDIUM == boardSize || boardSize == BoardSize.SMALL)) {
             return (myMoves.size() - opponentMoves.size()) * 10;
         }
-
-        System.out.println("Hard level or large board evaluation");
 
         int score = (myMoves.size() - opponentMoves.size()) * 10;
         int borderCenter = (board.size() - 1) / 2;
