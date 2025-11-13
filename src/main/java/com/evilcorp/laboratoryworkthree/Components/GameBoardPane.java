@@ -29,6 +29,7 @@ public class GameBoardPane extends Pane {
     // ================ Drawing Board ===================
     public void drawBoard(int n, int size) {
         getChildren().clear();
+        cellColors.clear();
 
         double centerX = getPrefWidth() / 2.0;
         double centerY = getPrefHeight() / 2.0;

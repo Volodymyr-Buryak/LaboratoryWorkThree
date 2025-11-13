@@ -152,6 +152,7 @@ public class Controller {
 
     private Shape findShapeByCoordinate(Coordinate coordinate) {
         for (Node node : gameBoardPane.getChildren()) {
+            System.out.println(node);
             if (node instanceof Shape shape) {
                 Coordinate coord = extractCoordinateFromShape(shape);
                 if (coord != null && coord.equals(coordinate)) {
